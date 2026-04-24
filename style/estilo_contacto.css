@@ -1,0 +1,186 @@
+/* Importación de fuente moderna y elegante */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&display=swap');
+
+:root {
+    --primary-gold: #c5a059; /* Un dorado elegante para detalles */
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.15);
+    --dark-bg: #0f1113;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--dark-bg);
+    color: #e0e0e0;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* 1. Header con Gradiente Animado (Efecto Wow) */
+header {
+    background: linear-gradient(-45deg, #1a1c1e, #2c3035, #121416, #212529);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    padding: 4rem 1rem;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+header h1 {
+    font-weight: 300;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font-size: clamp(1.2rem, 5vw, 2rem); /* Responsive automático */
+    text-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    margin: 0;
+    color: #ffffff;
+}
+
+/* 2. Navbar Estilo "Float" (Flotante y Cristalino) */
+.navbar {
+    background: rgba(15, 17, 19, 0.8) !important;
+    backdrop-filter: blur(15px); /* Efecto de desenfoque */
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--glass-border);
+    transition: all 0.4s ease;
+}
+
+.nav-link {
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin: 0 12px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Línea animada bajo los links */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--primary-gold);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: var(--primary-gold) !important;
+}
+
+/* 3. Carrusel Cinematográfico */
+.carousel-item img {
+    width: 100%;
+    aspect-ratio: 21 / 9; /* Formato ultra-panorámico elegante */
+    object-fit: cover;
+    filter: brightness(0.6) contrast(1.1);
+    transition: transform 10s ease; /* Zoom lento al estar activa */
+}
+
+.carousel-item.active img {
+    transform: scale(1.1);
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+    border-left: 3px solid var(--primary-gold);
+    padding: 2.5rem;
+    border-radius: 0 15px 15px 0;
+    text-align: left;
+    bottom: 20%;
+    max-width: 600px;
+}
+
+.carousel-caption h5 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+/* 4. Footer Minimalista */
+footer {
+    background-color: #08090a !important;
+    border-top: 1px solid var(--glass-border);
+    color: #666 !important;
+    padding: 4rem 0 !important;
+}
+
+footer p {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+
+
+.contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+        }
+
+        .form-control, .form-select {
+            background: rgba(255, 255, 255, 0.05) !important;
+            border: 1px solid rgba(255, 255, 255, 0.1) !important;
+            color: white !important;
+            border-radius: 12px;
+            padding: 12px 20px;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            background: rgba(255, 255, 255, 0.1) !important;
+            border-color: var(--primary-gold) !important;
+            box-shadow: 0 0 15px rgba(197, 160, 89, 0.3);
+        }
+
+        .form-label {
+            color: var(--primary-gold);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-left: 5px;
+        }
+
+        .btn-send {
+            background: var(--primary-gold);
+            color: black;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: none;
+            border-radius: 12px;
+            padding: 15px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-send:hover {
+            transform: scale(1.02);
+            background: #d4b475;
+            box-shadow: 0 0 20px rgba(197, 160, 89, 0.4);
+        }
+
+        /* Opción de los selects en modo oscuro */
+        option {
+            background: #1a1c1e;
+            color: white;
+        }
